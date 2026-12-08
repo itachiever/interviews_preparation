@@ -1,7 +1,3 @@
-Copy the following directly into your Git `.md` file:
-
-Writing
-
 # Cloud Security Automation Engineer
 
 ## About the role
