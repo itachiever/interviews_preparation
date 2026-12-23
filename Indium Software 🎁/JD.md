@@ -1,5 +1,7 @@
 # Job Type: Full Time - Permanent and Direct Payroll with Indium Software
 
+**Client:** Toyota
+
 **Location:** Bangalore
 
 **Work Mode:** 5 Days work in a month from client office.
@@ -17,9 +19,9 @@
 - Strong problem-solving, interpersonal, communication and presentation skills.
 - Experience working in a fast-paced Agile environment.
 
+---
 
-Client : Toyota
-Client: JD:
+# Client(Toyota) JD:
 - 4-6 years of experience in application and cloud-infrastructure security.
 - Strong expertise in risk assessment and threat modelling.
 - Perform threat modeling and security reviews for cloud infrastructure and applications across AWS, Azure and GCP, identify security exposures and develop mitigation plans.
