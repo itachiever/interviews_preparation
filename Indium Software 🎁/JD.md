@@ -1,5 +1,7 @@
 # Job Description
 
+Client – Daimler Truck Innovation Center India (DTICI) (Mercedes Benz)
+
 ## Key Responsibilities
 
 - Perform threat modeling and security architecture reviews for applications, APIs, and cloud architectures, identifying risks and recommending appropriate security controls.
