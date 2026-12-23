@@ -1,5 +1,3 @@
-md
-
 # Job Type: Full Time - Permanent and Direct Payroll with Indium Software
 
 **Location:** Bangalore
@@ -18,3 +16,12 @@ md
 - Experience with container technologies, including AKS, ECS or EKS.
 - Strong problem-solving, interpersonal, communication and presentation skills.
 - Experience working in a fast-paced Agile environment.
+
+
+Client : Toyota
+Client: JD:
+- 4-6 years of experience in application and cloud-infrastructure security.
+- Strong expertise in risk assessment and threat modelling.
+- Perform threat modeling and security reviews for cloud infrastructure and applications across AWS, Azure and GCP, identify security exposures and develop mitigation plans.
+- Work with IT and Operations teams to deploy threat-detection and mitigation solutions that improve incident response capabilities and overall cybersecurity readiness.
+- Assist with threat and risk reporting.
