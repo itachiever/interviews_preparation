@@ -1,6 +1,6 @@
 # Job Type: Full Time - Permanent and Direct Payroll with Indium Software
 
-**Client:** Toyota
+**Client:** Toyota 
 
 **Location:** Bangalore
 
