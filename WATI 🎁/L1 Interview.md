@@ -17,11 +17,11 @@
 15. What is your expected salary?
 16. Do you want to ask anything to me?
     
-    **Questions asked by me:**
+**Questions asked by me:**
     
-18. Is the project related to fintech or banking?
-19. Is this a replacement position, or are you hiring someone to support the growth of the project?
-20. Are the security tools mentioned in the JD the primary tools the team is currently using?
-21. Are SAST and SCA also handled through Snyk?
+1. Is the project related to fintech or banking?
+2. Is this a replacement position, or are you hiring someone to support the growth of the project?
+3. Are the security tools mentioned in the JD the primary tools the team is currently using?
+4. Are SAST and SCA also handled through Snyk?
 
 # 
